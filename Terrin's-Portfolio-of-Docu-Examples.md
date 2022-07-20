@@ -1,3 +1,3 @@
 # Title of my document
 ## Sub-title
-### Here is my documentation.
+Here is my documentation.
